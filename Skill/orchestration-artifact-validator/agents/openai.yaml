@@ -1,0 +1,6 @@
+interface:
+  display_name: "Orchestration Artifact Validator"
+  short_description: "Mechanically check governed artifacts for required evidence structure"
+  default_prompt: "Use $orchestration-artifact-validator to mechanically validate governed orchestration artifacts for required sections, shared evidence-binding structure, material delta, replayable verification structure, richer critique-response structure, and obvious anti-performative gaps before handoff or approval. When ordinary handoff is intended for a gate-required artifact family, prefer the shared close-out gate or the role-local one-key close-out wrapper so validator status, auto-generated baseline `CRITIQUE_REPORT`, critique-response assessment, generated evidence-ledger capture, governed `HANDOFF_PACKET` generation, and post-write bundle scan stay aligned."
+policy:
+  allow_implicit_invocation: true

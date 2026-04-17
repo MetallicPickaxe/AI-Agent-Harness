@@ -1,0 +1,6 @@
+interface:
+  display_name: "Legacy Memory Governor"
+  short_description: "Compact role memory and archive governance history into SQLite"
+  default_prompt: "Use $legacy-memory-governor to compact oversized *.memory.md files under the new-plus-concise-old-plus-archive-link model, or archive historical governance documents by family into each project-local Governance SQLite database while keeping current working state in place."
+policy:
+  allow_implicit_invocation: true

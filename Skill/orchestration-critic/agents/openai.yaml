@@ -1,0 +1,6 @@
+interface:
+  display_name: "Orchestration Critic"
+  short_description: "Adversarially challenge one target artifact before handoff or approval"
+  default_prompt: "Use $orchestration-critic to start from one compiled critique packet when available, read one target orchestration artifact plus its direct evidence, and issue one bounded `CRITIQUE_REPORT` that challenges weak evidence, confidence overshoot, replayability gaps, fake completion, unresolved alternative hypotheses, cross-surface contradictions, and other materially dangerous flaws. Where the role-local one-key close-out wrapper is driving the flow, it may generate one bounded baseline `CRITIQUE_REPORT` directly from the compiled packet before the shared close-out gate runs. If the verdict blocks ordinary flow, require owner-side `CRITIQUE_RESPONSE` or one explicit `OVERRIDE_RECORD` before normal handoff resumes, and mechanically re-challenge the response rather than accepting rhetorical reassurance."
+policy:
+  allow_implicit_invocation: true
