@@ -1,98 +1,71 @@
 # AI Agent Harness
 
-AI Agent Harness is a public orchestration and skill framework for governed AI-assisted coding workflows.
+AI Agent Harness is a constitution for projects that coding agents run for one person, called the owner.
 
-It publishes the control surface, role contracts, and review gates for a constrained multi-agent coding pipeline. It is meant to be studied, adapted, or reused by readers who want stronger execution discipline than an unconstrained agent loop normally provides.
+It describes the roles, the records, and the flow of work for such projects. With them, a new agent can take over a project from its files, do one task, and hand back evidence. It governs a project’s current truth and the right to decide. It says nothing about how a model should think. It is meant to be read by a person or by an agent, and then rebuilt in a project’s own words.
 
 ## What This Repository Contains
 
-- `Orchestration/`
-  Canonical constraints, schemas, guidance documents, templates, and versioned rule surfaces.
-- `Skill/legacy-memory-governor/`
-  Compacts oversized role memory and archives older governance history into SQLite.
-- `Skill/orchestration-router/`
-  Routes work into the correct role and orchestration entry path.
-- `Skill/orchestration-l1/`
-  Defines the L1 governance and review role.
-- `Skill/orchestration-l2/`
-  Defines the L2 planning and task-decomposition role.
-- `Skill/orchestration-l3/`
-  Defines the L3 execution role.
-- `Skill/orchestration-artifact-validator/`
-  Performs mechanical structural validation for governed artifacts.
-- `Skill/orchestration-critic/`
-  Performs one bounded adversarial critique pass over a target artifact.
+- `CONSTITUTION.md`
+  The Preamble and eight Articles: Roles, Authority, The Record, Work and Flow, Handoff, Contracts, Restraint, and Amendment. Each Article gives a principle, a skeleton of what must exist, and the rationale.
+- `BUILDING.md`
+  How an agent grows a harness from the constitution. It covers the minimum to build first, the choices to make locally, the parts to leave empty, and the project’s own amendment record. It ends by following one task through the whole flow.
 - `README.md` and `LICENSE`
-  Public package metadata and licensing.
+  Repository overview and licensing.
 
 ## Workflow Model At A Glance
 
-- The router decides which role should act next and which artifact should be produced.
-- L1 owns governance intake, review authority, planning release, and final integration review.
-- L2 owns planning artifacts such as compatibility checks, split strategy, task trees, and task packets.
-- L3 owns bounded recon and bounded execution within an already approved scope.
-- The artifact validator acts as the shared structural gate.
-- The critic acts as a bounded adversarial pressure layer before ordinary approval or handoff.
+- The owner sets the intent and the priorities, corrects course, and gives the final acceptance.
+- The Planner is the only role below the owner with the power to decide, and the only role that sends work.
+- An Executor carries out one task within its boundaries and gives evidence for every acceptance criterion.
+- An optional Investigator supplies findings and options, and an optional Verifier checks claims without fixing them.
+- Every handoff is one status line and one self-contained block.
+- The project’s current truth lives in files under version control, so a new agent can resume the project cold.
 
 ## How To Read This Repository
 
-If you are new to the repository, read in this order:
-
-1. `Orchestration/Version-Manifest.md`
-   Use this as the authoritative pointer to the active rule set.
-2. `Orchestration/0. Pipeline-AI Agentic Coding.md`
-   Read the end-to-end pipeline model first.
-3. `Orchestration/Constraint-System.md`
-   Read the system-wide invariants and shared orchestration rules.
-4. `Orchestration/Constraint-L1.md`, `Orchestration/Constraint-L2.md`, and `Orchestration/Constraint-L3.md`
-   Read the role-local constraints next.
-5. The relevant `Skill/<name>/SKILL.md`
-   Use the matching skill contract once you know which role or helper surface you care about.
-
-## Public Package Boundary
-
-This public package contains:
-
-- `Orchestration/`
-- selected public skills under `Skill/`
-- root-level public documentation such as `README.md`
-
-Local working directories that may exist beside this package are not part of the public repository contract.
+1. `CONSTITUTION.md`, the Preamble
+   Read the premise, the two failures a harness has to avoid, and the admission test first.
+2. `CONSTITUTION.md`, Articles I to VIII
+   Read the Articles in order. Later Articles rely on the roles and records that earlier ones define.
+3. `BUILDING.md`
+   Read it once the constitution is familiar. It turns the Articles into a first build.
 
 ## Scope And Non-Goals
 
-This repository is a governance-facing and orchestration-facing package. It is not presented as:
+This repository is a constitution. It is not presented as:
 
-- a turnkey hosted service,
-- a complete local runtime bundle,
-- a secret-management layer,
-- a model-provider abstraction product,
-- or a packaged end-user application.
+- a set of templates or forms to fill in,
+- an installable skill, plugin, or script,
+- a runtime or a hosted service,
+- or a copy of any working project’s records.
 
-Unless explicitly documented here, callers still own:
+Each project still owns:
 
-- model selection,
-- secret management,
-- execution wiring,
-- storage backends,
-- local automation,
-- deployment,
-- and environment-specific wrappers.
+- the names of its roles, records, and files,
+- its numbers, since every number in the text is a default,
+- its host, its tools, and its model routing,
+- and the place where its records live.
 
 ## Consumption Rules
 
-When consuming this repository:
+When using this repository:
 
-- treat `Orchestration/` as the canonical rule surface,
-- treat each public `Skill/<name>/SKILL.md` file as the contract for that skill,
-- do not assume undocumented local wrappers are part of the supported surface,
-- and do not treat absent runtime machinery as an accidental omission.
-
-This repository is intentionally published as a controlled, auditable subset rather than as a full dump of every surrounding local workflow.
+- give the three documents to your agent and ask it to build your own harness along these lines,
+- let your agent write your records in its own words,
+- and change a rule through Article VIII, keeping the record of why.
 
 ## Portability Rules
 
-- Repository-facing documentation is written in English.
-- Committed files must not contain machine-local absolute paths.
-- Environment assumptions must remain portable and caller-configurable.
+- Repository text is written in English.
+- No file names a machine or a local path.
+- Every number is a default that a project may change.
 
+## Versions
+
+- 2.0 is this constitution in three documents. It replaces 1.0.
+- 1.0 was an orchestration and skill framework. It remains readable in the commit history.
+
+## Contributors
+
+Written with Claude Code.
