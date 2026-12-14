@@ -6,9 +6,9 @@ It describes the roles, the records, and the flow of work for such projects. Wit
 
 ## What This Repository Contains
 
-- `CONSTITUTION.md`
+- `Constitution/CONSTITUTION.md`
   The Preamble and eight Articles: Roles, Authority, The Record, Work and Flow, Handoff, Contracts, Restraint, and Amendment. Each Article gives a principle, a skeleton of what must exist, and the rationale.
-- `BUILDING.md`
+- `Constitution/BUILDING.md`
   How an agent grows a harness from the constitution. It covers the minimum to build first, the choices to make locally, the parts to leave empty, and the project’s own amendment record. It ends by following one task through the whole flow.
 - `README.md` and `LICENSE`
   Repository overview and licensing.
@@ -24,11 +24,11 @@ It describes the roles, the records, and the flow of work for such projects. Wit
 
 ## How To Read This Repository
 
-1. `CONSTITUTION.md`, the Preamble
+1. `Constitution/CONSTITUTION.md`, the Preamble
    Read the premise, the two failures a harness has to avoid, and the admission test first.
-2. `CONSTITUTION.md`, Articles I to VIII
+2. `Constitution/CONSTITUTION.md`, Articles I to VIII
    Read the Articles in order. Later Articles rely on the roles and records that earlier ones define.
-3. `BUILDING.md`
+3. `Constitution/BUILDING.md`
    Read it once the constitution is familiar. It turns the Articles into a first build.
 
 ## Scope And Non-Goals
@@ -51,7 +51,7 @@ Each project still owns:
 
 When using this repository:
 
-- give the three documents to your agent and ask it to build your own harness along these lines,
+- give this README and the `Constitution/` folder to your agent, and ask it to build your own harness along these lines,
 - let your agent write your records in its own words,
 - and change a rule through Article VIII, keeping the record of why.
 
@@ -63,8 +63,9 @@ When using this repository:
 
 ## Versions
 
-- 2.0 is this constitution in three documents. It replaces 1.0.
+- 2.0 is this constitution, in the `Constitution/` folder. It replaces 1.0.
 - 1.0 was an orchestration and skill framework. It remains readable in the commit history.
+- Each version carries a git tag: `v1.0` and `v2.0`.
 
 ## Contributors
 
